@@ -1,0 +1,32 @@
+POST http://localhost:5000/user-api/user
+Content-Type: application/json
+
+{
+    "username":"nik",
+    "password":"nik",
+    "email":"nik@mail.com"
+}
+
+###
+POST http://localhost:5000/task-api/task
+Content-Type: application/json
+cookie:token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7Il9pZCI6IjY5MjVkOWI2MDA4MDZhYTU2MmI1M2UyNyIsInVzZXJuYW1lIjoibmlraGlsIiwicGFzc3dvcmQiOiIkMmIkMTIkVi9tbWx2REZMWi41NXgxZGtyQXRzLndteTg2WU5BTXVLU2xWcUJIZm55VHo4clF2U2hYLy4iLCJlbWFpbCI6Im5pa2hpbEBtYWlsLmNvbSIsImNyZWF0ZWRBdCI6IjIwMjUtMTEtMjVUMTY6MzA6NDYuNTM5WiIsInVwZGF0ZWRBdCI6IjIwMjUtMTEtMjVUMTY6MzA6NDYuNTM5WiJ9LCJpYXQiOjE3NjQxNDQzMDcsImV4cCI6MTc2NDc0OTEwN30.KG8qikVlgazDnPaujkbvQuZMIYxZKk5NGRf_FcMzlY4; Path=/; HttpOnly; Secure; SameSite=None
+
+{
+    "title":"training",
+    "description":"react"
+}
+
+
+###
+POST http://localhost:5000/user-api/user-login
+Content-Type: application/json
+
+{
+     "email":"nikhil@mail.com",
+     "password":"nikhil"
+}
+
+###
+GET http://localhost:5000/user-api/test
+Cookie: token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyIjp7Il9pZCI6IjY5MjVkOWI2MDA4MDZhYTU2MmI1M2UyNyIsInVzZXJuYW1lIjoibmlraGlsIiwicGFzc3dvcmQiOiIkMmIkMTIkVi9tbWx2REZMWi41NXgxZGtyQXRzLndteTg2WU5BTXVLU2xWcUJIZm55VHo4clF2U2hYLy4iLCJlbWFpbCI6Im5pa2hpbEBtYWlsLmNvbSIsImNyZWF0ZWRBdCI6IjIwMjUtMTEtMjVUMTY6MzA6NDYuNTM5WiIsInVwZGF0ZWRBdCI6IjIwMjUtMTEtMjVUMTY6MzA6NDYuNTM5WiJ9LCJpYXQiOjE3NjQxNDQzMDcsImV4cCI6MTc2NDc0OTEwN30.KG8qikVlgazDnPaujkbvQuZMIYxZKk5NGRf_FcMzlY4; Path=/; HttpOnly; Secure; SameSite=None
